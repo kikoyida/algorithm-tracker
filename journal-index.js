@@ -1,6 +1,9 @@
 /* Published journals only. Drafts in Obsidian are added after review. */
 window.journalIndex = (() => {
   const entries = [
+    { date: '2026-12-05', title: '残冰断开后的运动', summary: '追踪融断后突然消失的残冰，补算叶面支撑和水桥，并定位冰面闪烁的原因。' },
+    { date: '2026-12-04', title: '冰枝断裂与叶面折射', summary: '观察冰枝受力与挂水，并用扫描枯叶对照干叶、湿痕和积水的折射。' },
+    { date: '2026-12-03', title: '冰晶质感与叶面融水', summary: '对照微距照片调整冰晶和枯叶，检查残冰落稳、融水接触与叶面湿痕。' },
     { date: '2026-11-29', title: '着色参数对照与水体染色构思', summary: '换灯位观察漫反射，更新 ShadingLab 的反射控制，并参考实拍构思浅水染色实验。' },
     { date: '2026-11-27', title: 'ShadingLab 皮肤着色测试', summary: '把 BRDF 切换接入 UE 的皮肤着色分支，对比皮肤和皮衣的受光，并拆解参考画面里的逆向反射和半影。' },
     { date: '2026-11-26', title: '《木卫四协议》明暗交界与 UE 人脸对照', summary: '用侧光球测试《木卫四协议》的明暗交界，再在 UE 中对比 Twinblast 脸部的 Lambert 与 Burley 漫反射。' },
