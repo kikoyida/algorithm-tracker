@@ -13,8 +13,8 @@
         "ac": 2,
         "try": 1,
         "tags": [
-            "math",
-            "strings"
+            "strings",
+            "math"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -61,8 +61,8 @@
         "ac": 4,
         "try": 7,
         "tags": [
-            "implementation",
             "games",
+            "implementation",
             "greedy"
         ],
         "codeforces": 2,
@@ -97,9 +97,9 @@
         "ac": 2,
         "try": 2,
         "tags": [
-            "bitmasks",
             "sortings",
-            "greedy"
+            "greedy",
+            "bitmasks"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -124,12 +124,12 @@
         "ac": 5,
         "try": 8,
         "tags": [
-            "math",
+            "implementation",
+            "*special",
+            "greedy",
             "brute force",
             "dp",
-            "*special",
-            "implementation",
-            "greedy"
+            "math"
         ],
         "codeforces": 5,
         "atcoder": 0,
@@ -151,10 +151,10 @@
         "ac": 2,
         "try": 0,
         "tags": [
-            "constructive algorithms",
-            "math",
             "implementation",
-            "greedy"
+            "constructive algorithms",
+            "greedy",
+            "math"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -176,13 +176,13 @@
         "ac": 2,
         "try": 1,
         "tags": [
-            "math",
-            "brute force",
             "games",
-            "constructive algorithms",
             "implementation",
             "sortings",
-            "greedy"
+            "greedy",
+            "brute force",
+            "constructive algorithms",
+            "math"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -194,11 +194,11 @@
         "ac": 3,
         "try": 0,
         "tags": [
-            "math",
+            "implementation",
+            "greedy",
             "brute force",
             "number theory",
-            "implementation",
-            "greedy"
+            "math"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -222,9 +222,9 @@
         "ac": 2,
         "try": 2,
         "tags": [
+            "implementation",
             "*special",
             "strings",
-            "implementation",
             "graph matchings"
         ],
         "codeforces": 2,
@@ -237,11 +237,11 @@
         "ac": 3,
         "try": 1,
         "tags": [
-            "math",
-            "chinese remainder theorem",
-            "number theory",
             "implementation",
-            "greedy"
+            "greedy",
+            "number theory",
+            "chinese remainder theorem",
+            "math"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -253,8 +253,8 @@
         "ac": 1,
         "try": 2,
         "tags": [
-            "data structures",
-            "greedy"
+            "greedy",
+            "data structures"
         ],
         "codeforces": 1,
         "atcoder": 0,
@@ -266,14 +266,14 @@
         "ac": 2,
         "try": 6,
         "tags": [
-            "schedules",
-            "math",
             "two pointers",
             "brute force",
             "expression parsing",
-            "binary search",
+            "math",
             "implementation",
-            "sortings"
+            "sortings",
+            "schedules",
+            "binary search"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -286,9 +286,9 @@
         "try": 7,
         "tags": [
             "constructive algorithms",
-            "strings",
             "sortings",
-            "greedy"
+            "greedy",
+            "strings"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -310,9 +310,9 @@
         "ac": 3,
         "try": 2,
         "tags": [
-            "binary search",
             "math",
-            "greedy"
+            "greedy",
+            "binary search"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -324,10 +324,10 @@
         "ac": 2,
         "try": 2,
         "tags": [
-            "bitmasks",
-            "brute force",
             "sortings",
-            "greedy"
+            "greedy",
+            "brute force",
+            "bitmasks"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -339,13 +339,13 @@
         "ac": 4,
         "try": 5,
         "tags": [
-            "math",
-            "brute force",
-            "trees",
-            "dp",
-            "constructive algorithms",
             "implementation",
-            "greedy"
+            "greedy",
+            "brute force",
+            "constructive algorithms",
+            "math",
+            "dp",
+            "trees"
         ],
         "codeforces": 4,
         "atcoder": 0,
@@ -357,9 +357,9 @@
         "ac": 1,
         "try": 1,
         "tags": [
-            "bitmasks",
             "math",
-            "brute force"
+            "brute force",
+            "bitmasks"
         ],
         "codeforces": 1,
         "atcoder": 0,
@@ -371,14 +371,14 @@
         "ac": 4,
         "try": 0,
         "tags": [
-            "math",
             "two pointers",
             "greedy",
             "brute force",
-            "binary search",
             "constructive algorithms",
+            "math",
             "data structures",
-            "implementation"
+            "implementation",
+            "binary search"
         ],
         "codeforces": 4,
         "atcoder": 0,
@@ -390,8 +390,8 @@
         "ac": 3,
         "try": 1,
         "tags": [
-            "constructive algorithms",
             "implementation",
+            "constructive algorithms",
             "sortings"
         ],
         "codeforces": 3,
@@ -414,11 +414,11 @@
         "ac": 3,
         "try": 2,
         "tags": [
-            "schedules",
-            "brute force",
             "games",
-            "binary search",
-            "greedy"
+            "greedy",
+            "brute force",
+            "schedules",
+            "binary search"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -455,11 +455,11 @@
         "ac": 3,
         "try": 0,
         "tags": [
-            "math",
-            "dp",
+            "combinatorics",
             "constructive algorithms",
+            "math",
             "number theory",
-            "combinatorics"
+            "dp"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -481,14 +481,14 @@
         "ac": 4,
         "try": 0,
         "tags": [
-            "math",
-            "brute force",
-            "strings",
-            "trees",
             "graphs",
+            "brute force",
             "constructive algorithms",
+            "trees",
             "dfs and similar",
-            "dsu"
+            "dsu",
+            "strings",
+            "math"
         ],
         "codeforces": 3,
         "atcoder": 0,
@@ -510,9 +510,9 @@
         "ac": 1,
         "try": 2,
         "tags": [
+            "implementation",
             "two pointers",
             "brute force",
-            "implementation",
             "binary search"
         ],
         "codeforces": 1,
@@ -535,14 +535,14 @@
         "ac": 6,
         "try": 2,
         "tags": [
-            "math",
             "two pointers",
-            "number theory",
             "greedy",
             "brute force",
             "constructive algorithms",
+            "number theory",
             "data structures",
-            "2-sat"
+            "2-sat",
+            "math"
         ],
         "codeforces": 6,
         "atcoder": 0,
@@ -564,9 +564,9 @@
         "ac": 2,
         "try": 2,
         "tags": [
-            "math",
+            "greedy",
             "number theory",
-            "greedy"
+            "math"
         ],
         "codeforces": 2,
         "atcoder": 0,
@@ -578,9 +578,9 @@
         "ac": 2,
         "try": 0,
         "tags": [
+            "two pointers",
             "greedy",
             "binary search",
-            "two pointers",
             "dp"
         ],
         "codeforces": 2,
